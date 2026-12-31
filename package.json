@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-tiktok-comment-scraper",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Scrape comments and replies from any TikTok video by URL. Get comment text, likes, reply counts, timestamps, language and commenter profiles. Export to JSON, CSV or Excel. No login or proxy needed.",
 	"keywords": [
 		"n8n-community-node-package",
